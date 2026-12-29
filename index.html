@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f1f1ef" />
+    <meta name="description" content="Doudou 的个人作品集与在线简历，展示 AE 动态设计、AI 影像与 3D 视觉。" />
+    <title>Doudou / 作品集与个人简历</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      if (location.hash === "#resume") location.replace("/resume.html");
+      try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}
+    </script>
+  </head>
+  <body data-page="portfolio">
+    <a class="skip-link" href="#work">跳转到作品</a>
+    <header class="site-header">
+      <a href="#home" class="wordmark" aria-label="个人网站首页"><span data-profile="name">Doudou</span><span class="brand-description"> / Portfolio & Résumé</span></a>
+      <nav aria-label="主导航">
+        <a href="#work" class="current" data-nav="work">作品 <span>Work</span></a>
+        <a href="/resume.html" data-nav="resume">简历 <span>Résumé</span></a>
+        <a href="#contact" data-nav="contact">联系 <span>Contact</span></a>
+        <button class="theme-toggle" aria-label="切换深浅主题" title="切换深浅主题"><span aria-hidden="true">◐</span></button>
+      </nav>
+    </header>
+    <main>
+      <section class="personal-intro" id="home" aria-labelledby="intro-title">
+        <div class="intro-identity"><p class="intro-kicker"><span data-profile="name">Doudou</span> / Personal portfolio</p><h1 id="intro-title" data-profile="headline">让作品，介绍我。</h1><p class="intro-direction" data-profile="direction">AE / AI / 3D 视觉创作</p></div>
+        <div class="intro-copy"><p data-profile="introduction"></p><div class="intro-actions"><a class="text-link" href="#work">浏览作品 <span aria-hidden="true">↘</span></a></div></div>
+      </section>
+      <section id="work" class="work-section" aria-labelledby="work-heading">
+        <div class="work-toolbar">
+          <h2 id="work-heading">精选作品<span>Selected projects / AE, AI & 3D</span></h2>
+          <div class="filters" role="group" aria-label="作品分类">
+            <button data-filter="all" class="active" aria-pressed="true">All<sup>06</sup></button>
+            <button data-filter="ae" aria-pressed="false">AE<sup>02</sup></button>
+            <button data-filter="ai" aria-pressed="false">AI<sup>02</sup></button>
+            <button data-filter="3d" aria-pressed="false">3D<sup>02</sup></button>
+          </div>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <div class="work-footnote"><p>点击作品，了解项目背景、个人职责与创作过程。</p><p>当前封面与内容为示意，待替换真实作品。</p></div>
+        <p class="sr-only" id="filter-status" role="status" aria-live="polite">显示全部 6 个项目</p>
+      </section>
+      <section class="portfolio-about" aria-labelledby="about-title"><h2 id="about-title">作品背后</h2><div><p>在动态、影像与三维之间，<br />寻找想法的不同形态。</p><a class="text-link" href="/resume.html">认识我 / 查看简历 <span aria-hidden="true">↗</span></a></div></section>
+      <section class="contact-section" id="contact" aria-labelledby="contact-title"><div><p class="section-kicker">Get in touch</p><h2 id="contact-title">从一声你好开始。</h2><p class="contact-intro">项目合作、工作机会，或关于作品的交流。</p></div><div class="contact-details"><p class="contact-email" id="contact-email">联系方式待补充</p><dl id="contact-list"></dl><div id="social-links"></div></div>
+      </section>
+    </main>
+    <footer><a href="#home" class="footer-brand" data-profile="name">Doudou</a><p>个人作品集 / AE, AI & 3D</p><a href="#home">回到顶部 ↑</a></footer>
+    <dialog class="project-dialog" aria-labelledby="detail-title">
+      <div class="detail-toolbar"><span id="detail-category"></span><button class="close-dialog" aria-label="关闭项目详情">关闭 <span aria-hidden="true">×</span></button></div>
+      <div class="detail-art" id="detail-art"></div>
+      <div class="detail-content"><div><p class="detail-eyebrow" id="detail-status">项目展示</p><h2 id="detail-title"></h2><dl id="detail-meta"></dl></div><div><h3 class="detail-section-title">项目介绍</h3><p id="detail-description"></p><h3 class="detail-section-title">我的职责与创作过程</h3><p id="detail-process"></p></div></div>
+      <div id="detail-media" class="detail-media"></div>
+      <div class="detail-navigation"><button id="previous-project">← 上一个项目</button><button id="next-project">下一个项目 →</button></div>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f1f1ef" />
+    <meta name="description" content="Doudou 的个人简历：个人介绍、工作经历、教育背景、创作方向与技能。" />
+    <title>Doudou / 个人简历</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try { document.documentElement.dataset.theme = localStorage.getItem('portfolio-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch {}
+    </script>
+  </head>
+  <body class="resume-page resume-editorial" data-page="resume">
+    <a class="skip-link" href="#resume">跳转到简历</a>
+    <header class="site-header">
+      <a href="/" class="wordmark" aria-label="个人网站首页"><span data-profile="name">Doudou</span><span class="brand-description"> / Portfolio & Résumé</span></a>
+      <nav aria-label="主导航">
+        <a href="/#work" data-nav="work">作品 <span>Work</span></a>
+        <a href="/resume.html" class="current" aria-current="page" data-nav="resume">简历 <span>Résumé</span></a>
+        <a href="#contact" data-nav="contact">联系 <span>Contact</span></a>
+        <button class="theme-toggle" aria-label="切换深浅主题" title="切换深浅主题"><span aria-hidden="true">◐</span></button>
+      </nav>
+    </header>
+    <main>
+      <section class="resume-cover" id="resume" aria-labelledby="resume-title">
+        <div class="cover-topline"><p>About & résumé / 个人简历</p><button class="print-resume">打印 / 保存 PDF <span aria-hidden="true">↗</span></button></div>
+        <div class="identity-grid">
+          <div class="identity-main">
+            <h1 id="resume-title"><span data-profile="name">Doudou</span><span class="identity-period">.</span></h1>
+            <p class="identity-direction" data-profile="direction">AE / AI / 3D 视觉创作</p>
+            <p class="identity-statement">在动态与想象之间，<br />让灵感成为画面。</p>
+            <div class="identity-bottom"><a href="/#work">浏览作品 <span aria-hidden="true">↗</span></a></div>
+          </div>
+          <figure class="identity-art"><div id="identity-art" role="img" aria-label="原创金属曲线形态，页面视觉实验"></div><figcaption><span>形态实验 / 页面视觉示意</span><span>悬停预览</span></figcaption></figure>
+        </div>
+      </section>
+      <nav class="resume-index" aria-label="简历内容"><a href="#profile">关于我</a><a href="#practice">创作方向</a><a href="#background">经历与教育</a><a href="#contact">联系方式</a></nav>
+      <section class="profile-section resume-reveal" id="profile" aria-labelledby="bio-heading">
+        <div class="profile-heading"><h2 id="bio-heading">关于我</h2><p>Behind the work</p></div>
+        <div class="profile-overview"><p class="biography" id="biography"></p><dl class="profile-facts"><div><dt>创作方向</dt><dd>动态 / 影像 / 三维</dd></div><div><dt>所在地</dt><dd data-profile="location">待补充</dd></div><div><dt>邮箱</dt><dd id="resume-email">待补充</dd></div></dl><p class="resume-data-note">个人简介与履历资料将在确认后补充。</p></div>
+      </section>
+      <section class="practice-section resume-reveal" id="practice" aria-labelledby="practice-heading">
+        <div class="practice-heading"><h2 id="practice-heading">动态，影像，空间。</h2><p>从不同的媒介，寻找合适的表达。</p></div>
+        <div class="practice-projects">
+          <a class="practice-project practice-ae" href="/?category=ae#work" aria-label="查看 AE 动态设计作品"><div class="practice-image" data-practice-art="ae" role="img" aria-label="AE 字体与图形动态示意"></div><div class="practice-caption"><div><span class="practice-code">AE</span><h3>动态设计</h3><p>字体动画 / 视觉包装 / 节奏表达</p></div><span class="practice-arrow" aria-hidden="true">↗</span></div></a>
+          <a class="practice-project practice-ai" href="/?category=ai#work" aria-label="查看 AI 影像探索作品"><div class="practice-image" data-practice-art="ai" role="img" aria-label="AI 场景概念方向示意，程序绘制"></div><div class="practice-caption"><div><span class="practice-code">AI</span><h3>影像探索</h3><p>概念场景 / 视觉叙事 / 生成实验</p></div><span class="practice-arrow" aria-hidden="true">↗</span></div></a>
+          <a class="practice-project practice-three" href="/?category=3d#work" aria-label="查看 3D 三维视觉作品"><div class="practice-image" data-practice-art="3d" role="img" aria-label="3D 空间与几何构成示意"></div><div class="practice-caption"><div><span class="practice-code">3D</span><h3>三维视觉</h3><p>材质研究 / 形态探索 / 空间构成</p></div><span class="practice-arrow" aria-hidden="true">↗</span></div></a>
+        </div>
+        <p class="practice-note">以上为创作方向示意，点击进入对应分类作品。</p>
+      </section>
+      <section class="background-section resume-reveal" id="background" aria-labelledby="background-heading">
+        <div class="background-heading"><h2 id="background-heading">经历与教育</h2><p>Background</p></div>
+        <div class="background-content">
+          <div class="background-columns"><section class="background-block" aria-labelledby="experience-heading"><h3 id="experience-heading">工作经历 <span>Experience</span></h3><div id="experience-list"></div></section><section class="background-block" aria-labelledby="education-heading"><h3 id="education-heading">教育背景 <span>Education</span></h3><div id="education-list"></div></section></div>
+          <section class="tools-block" aria-labelledby="tools-heading"><h3 id="tools-heading">工具与技能</h3><div id="tools-list"></div></section>
+        </div>
+      </section>
+      <section class="contact-section resume-reveal" id="contact" aria-labelledby="contact-title"><div><p class="section-kicker">Get in touch</p><h2 id="contact-title">聊聊下一个想法。</h2><p class="contact-intro">项目合作、工作机会，或关于作品的交流。</p></div><div class="contact-details"><p class="contact-email" id="contact-email">联系方式待补充</p><dl id="contact-list"></dl><div id="social-links"></div></div></section>
+    </main>
+    <footer><a href="/" class="footer-brand" data-profile="name">Doudou</a><p>个人简历 / Résumé</p><a href="/#work">返回作品集 ↗</a></footer>
+    <script type="module" src="/src/resume.js"></script>
+  </body>
+</html>
